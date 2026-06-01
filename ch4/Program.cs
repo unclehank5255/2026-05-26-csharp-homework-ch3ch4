@@ -2,6 +2,11 @@
 // Console.WriteLine("利用while寫一程式求N個數字的最大值:");
 // Console.WriteLine("請先輸入N:");
 // int N = Convert.ToInt32(Console.ReadLine());
+// while(N <= 0)
+// {
+//     Console.WriteLine("N不得小於0請重新輸入N:");
+//     N = Convert.ToInt32(Console.ReadLine());
+// }
 // while (N < 0)
 // {
 //     Console.WriteLine("提示：Ｎ不得小於0");
@@ -63,7 +68,7 @@
 // Console.WriteLine("利用while寫一程式，讀入N個數字，找到第一個大於7而小於10的數字就停止，而且列印出這個數字:");
 // Console.WriteLine("請輸入Ｎ:");
 // int N = Convert.ToInt32(Console.ReadLine());
-
+// bool a = true;
 // int i = 0;
 // while (i < N)
 // {
@@ -71,10 +76,15 @@
 //     int input = Convert.ToInt32(Console.ReadLine());
 //     if (input > 7 && input < 10)
 //     {
+        
 //         Console.WriteLine("印出:"+input);
 //         break;
 //     }
 //     i++;
+// }
+// if (a)
+// {
+//     Console.WriteLine("沒有找到");
 // }
 
 //4-5
