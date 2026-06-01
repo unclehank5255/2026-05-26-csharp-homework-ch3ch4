@@ -32,10 +32,15 @@
 // Console.WriteLine("輸入N個整數，求其最小值:");
 // Console.Write("先輸入N:");
 // int N = Convert.ToInt32(Console.ReadLine());
-// int min =int.MaxValue;
-// for(int i = 0; i < N; i++)
+// while (N <= 0)
 // {
-//     Console.WriteLine($"第{i+1}個數是");
+//     Console.Write("N 必須大於 0，請重新輸入N:");
+//     N = Convert.ToInt32(Console.ReadLine());
+// }
+// int min = int.MaxValue;
+// for (int i = 0; i < N; i++)
+// {
+//     Console.WriteLine($"第{i + 1}個數是");
 //     int input = Convert.ToInt32(Console.ReadLine());
 //     if (input < min)
 //     {
@@ -48,6 +53,11 @@
 // Console.WriteLine("輸入N個整數，求其最小值:");
 // Console.Write("先輸入N:");
 // int N = Convert.ToInt32(Console.ReadLine());
+// while (N <= 0)
+// {
+//     Console.Write("N 必須大於 0，請重新輸入N:");
+//     N = Convert.ToInt32(Console.ReadLine());
+// }
 // int min = int.MaxValue;
 // int i = 0;
 // while (i < N)
@@ -76,11 +86,15 @@
 //         count++;
 //     }
 // }
+// if(count>0){
 // Console.WriteLine("大於12的數字分別是:");
 // for(int i = 0; i < count; i++)
 // {
 //     Console.WriteLine(results[i]);
 // }
+// }
+// else
+// Console.WriteLine("沒有找到大於12的數字");
 
 //3-3while
 // Console.WriteLine("輸入10個整數，列出其中所有大於12的數字:");
@@ -98,14 +112,18 @@
 //     }
 //     i++;
 // }
-// Console.WriteLine("大於12的數字分別是:");
-// int j = 0;
-// while (j < count)
+// if (count > 0)
 // {
-//     Console.WriteLine(results[j]);
-//     j++;
+//     Console.WriteLine("大於12的數字分別是:");
+//     int j = 0;
+//     while (j < count)
+//     {
+//         Console.WriteLine(results[j]);
+//         j++;
+//     }
 // }
-
+// else
+//     Console.WriteLine("沒有找到大於12的數字");
 //3-4for
 
 // Console.WriteLine("輸入10個整數，列出其中所有大於12的數字的總和:");
@@ -139,8 +157,14 @@
 
 //3-5for
 // Console.WriteLine("輸入N個數字，求其所有奇數中的最大值:");
-// Console.WriteLine("請先輸入Ｎ");
+// Console.WriteLine("請先輸入Ｎ:");
 // int N = Convert.ToInt32(Console.ReadLine());
+// while (N <= 0)
+// {
+//     Console.Write("N 必須大於 0，請重新輸入N:");
+//     N = Convert.ToInt32(Console.ReadLine());
+// }
+
 // int max = int.MinValue;
 // for (int i = 0; i < N; i++)
 // {
@@ -162,6 +186,11 @@
 // Console.WriteLine("輸入N個數字，求其所有奇數中的最大值:");
 // Console.WriteLine("請先輸入Ｎ");
 // int N = Convert.ToInt32(Console.ReadLine());
+// while (N <= 0)
+// {
+//     Console.Write("N 必須大於 0，請重新輸入N:");
+//     N = Convert.ToInt32(Console.ReadLine());
+// }
 // int max = int.MinValue;
 // int i = 0;
 // while (i < N)
@@ -219,7 +248,7 @@
 
 //3.7for
 // Console.WriteLine("輸入N個數字，其中有些是負數，將這些負數轉換成正數:");
-// Console.WriteLine("請先輸入Ｎ");
+// Console.WriteLine("請先輸入Ｎ:");
 // int N = Convert.ToInt32(Console.ReadLine());
 // int[] result = new int[N];
 // int count = 0;
@@ -233,24 +262,23 @@
 //         result[count] = num;
 //         count++;
 //     }
-// }
-
-// if (count == 0)
-// {
-//     Console.WriteLine("你沒有輸入負數喔");
-// }
-// else
-// {
-//     Console.WriteLine($"其中的負數轉換後是:");
-//     for (int i = 0; i < count; i++)
+//     else
 //     {
-//         Console.WriteLine(result[i]);
+//         result[count] = num;
+//         count++;
 //     }
 // }
 
+// Console.WriteLine($"轉換後是:");
+// for (int i = 0; i < count; i++)
+// {
+//     Console.WriteLine(result[i]);
+// }
+
+
 //3.7while
 // Console.WriteLine("輸入N個數字，其中有些是負數，將這些負數轉換成正數:");
-// Console.WriteLine("請先輸入Ｎ");
+// Console.WriteLine("請先輸入Ｎ:");
 // int N = Convert.ToInt32(Console.ReadLine());
 // int[] result = new int[N];
 // int count = 0;
@@ -265,23 +293,22 @@
 //         result[count] = num;
 //         count++;
 //     }
+//     else
+//     {
+//         result[count] = num;
+//         count++;
+//     }
 //     i++;
 // }
 
-// if (count == 0)
+// Console.WriteLine($"轉換後是:");
+// int j = 0;
+// while (j < count)
 // {
-//     Console.WriteLine("你沒有輸入負數喔");
+//     Console.WriteLine(result[j]);
+//     j++;
 // }
-// else
-// {
-//     Console.WriteLine($"其中的負數轉換後是:");
-//     int j = 0;
-//     while (j < count)
-//     {
-//         Console.WriteLine(result[j]);
-//         j++;
-//     }
-// }
+
 
 //補充題第一題for
 // Console.WriteLine("判斷101-200之間有多少個質數，並輸出所有質數:");
